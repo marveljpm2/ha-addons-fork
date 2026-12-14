@@ -1,6 +1,6 @@
 name: "Pulse PVE Monitoring"
 slug: "pulse_pve_monitoring"
-version: "latest"
+version: "6.10.0"
 description: "Pulse monitoring server (Proxmox + Docker) running as a Home Assistant add-on."
 url: "https://github.com/rcourtman/Pulse"
 

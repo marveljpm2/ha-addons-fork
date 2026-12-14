@@ -1,6 +1,6 @@
 {
-  "name": "Kosztyk Home Assistant Add-ons",
-  "url": "https://github.com/Kosztyk/homeassistant-addons",
-  "maintainer": "Kosztyk<kosztyk@gmail.com>",
-  "slug": "kosztyk_addons"
+  "name": "Kosztyk Home Assistant Add-ons (fuzzywalls fork)",
+  "url": "http://10.10.0.141:3000/forgejo-admin/ha-addons-fork",
+  "maintainer": "Kosztyk<kosztyk@gmail.com> (fork maintained by fuzzywalls homelab)",
+  "slug": "fuzzywalls_kosztyk_addons"
 }
